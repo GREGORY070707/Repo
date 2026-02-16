@@ -3,6 +3,7 @@ import React, { useState, useEffect } from 'react';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import Features from './components/Features';
+import Team from './components/Team';
 import Testimonials from './components/Testimonials';
 import GrowthCoach from './components/GrowthCoach';
 import Footer from './components/Footer';
@@ -59,6 +60,8 @@ const App: React.FC = () => {
         </section>
 
         <Features />
+
+        <Team />
 
         <section className="py-32 px-8 max-w-[1440px] mx-auto">
           <div className="bg-[#0D0D0D] rounded-[4rem] p-12 md:p-32 border border-white/5 overflow-hidden relative shadow-2xl glass-dark">
