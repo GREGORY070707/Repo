@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ScalePath - The premier blueprint for elite agencies. High-margin systems for world-class founders.">
+    <title>ScalePath | The Elite Agency Standard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #FF4D00; /* Safety Orange */
+            --background: #050505; /* True Black */
+            --surface: #0D0D0D; /* Card surface */
+            --text-primary: #FFFFFF;
+            --text-secondary: #555555;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--background);
+            color: var(--text-primary);
+            font-size: 18px;
+            line-height: 1.6;
+            letter-spacing: -0.01em;
+            margin: 0;
+            overflow-x: hidden;
+            /* Architectural Grid Pattern */
+            background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.03) 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+
+        /* Reduced motion support */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        /* Skip link for accessibility */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border-width: 0;
+        }
+        .focus\:not-sr-only:focus {
+            position: static;
+            width: auto;
+            height: auto;
+            padding: inherit;
+            margin: inherit;
+            overflow: visible;
+            clip: auto;
+            white-space: normal;
+        }
+
+        .text-stroke {
+            -webkit-text-stroke: 1.5px rgba(255, 77, 0, 0.4); /* Stronger Orange Stroke */
+            color: transparent;
+            transition: -webkit-text-stroke 0.5s ease;
+        }
+
+        .display-elite {
+            font-size: clamp(4rem, 15vw, 14rem);
+            font-weight: 900;
+            line-height: 0.8;
+            letter-spacing: -0.07em;
+            text-transform: uppercase;
+        }
+
+        /* Bracket animation refined */
+        .bracket-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0px;
+            transition: all 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+            cursor: pointer;
+            position: relative;
+        }
+        .bracket-link:focus-visible {
+            outline: 2px solid var(--primary);
+            outline-offset: 4px;
+            border-radius: 2px;
+        }
+        .bracket-link .bracket {
+            opacity: 0;
+            transition: all 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+            color: var(--primary);
+            font-weight: 200;
+        }
+        .bracket-link:hover .bracket {
+            opacity: 1;
+        }
+        .bracket-link:hover .bracket-left { transform: translateX(-12px); }
+        .bracket-link:hover .bracket-right { transform: translateX(12px); }
+
+        .glass-dark {
+            background: rgba(13, 13, 13, 0.7);
+            backdrop-filter: blur(40px) saturate(180%);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        /* Smooth reveal animations */
+        @keyframes reveal {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .reveal-node { animation: reveal 1s ease forwards; }
+
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: var(--background); }
+        ::-webkit-scrollbar-thumb { background: #1a1a1a; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--primary); }
+
+        /* Mega menu style transitions */
+        .menu-drop {
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(10px);
+            transition: all 0.3s ease;
+        }
+        .group:hover .menu-drop {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.41.0",
+    "gsap": "https://esm.sh/gsap@3.12.5"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module" src="index.tsx"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
